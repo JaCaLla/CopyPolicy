@@ -35,6 +35,17 @@ struct ContentView: View {
                     Text("• Avoid sharing screenshots.\n• Enable Face ID for showing sensitive information.")
                         .foregroundStyle(.secondary)
                 }
+                
+                Button {
+                    // Ejemplo: regenerar/limpiar datos
+                    cardNumber = "•••• •••• •••• ••••"
+                    cvv = "•••"
+                    iban = "ES•• •••• •••• •••• •••• ••••"
+                } label: {
+                    Label("Mask manually", systemImage: "eye.trianglebadge.exclamationmark.fill")
+                }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
             }
             .padding(24)
         }

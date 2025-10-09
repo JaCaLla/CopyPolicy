@@ -30,7 +30,6 @@ struct SensitiveCard: View {
             Text(primary)
                 .font(.system(.title2, design: .monospaced).weight(.semibold))
                 .conditionalTextSelection(isSelectable)
-               // .textSelection(isSelectable ? .enabled : .disabled)
             Text(secondary)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
